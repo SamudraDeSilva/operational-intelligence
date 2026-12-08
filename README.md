@@ -1,4 +1,4 @@
-# Rail Operational Intelligence - v3.0.0 | Overview & Reporting Hub
+# Operational Intelligence - v3.0.0 | Overview & Reporting Hub
 
 **Python · SQLite · CustomTkinter · Jupyter · Playwright (optional) · PDF/HTML reporting**
 
