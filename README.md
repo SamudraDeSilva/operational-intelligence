@@ -108,7 +108,7 @@ The automated suite covers template inputs, date semantics, deduplication, no-sh
 
 **Operational Intelligence v3.0.0 - Production Ready**
 
-Operational Intelligence v3.0.0 is a fully developed operational intelligence and reporting application designed to automate data processing, monitor operational performance and support data-driven decision-making.
+Operational Intelligence v3.0.0 is a fully developed operational intelligence and reporting application designed to automate data processing, monitor operational performance and support data-driven decision-making for organisations.
 
 The application integrates automated WhatsApp data capture, structured data processing, KPI monitoring and reporting capabilities within a unified operational framework.
 
